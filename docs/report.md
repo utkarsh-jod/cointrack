@@ -4,10 +4,11 @@
 
 ## 1. Cover Page
 - **Title:** CoinTrack – Personal Finance Manager  
-- **Developed By:** *Student Name, Register Number*  
-- **Course / Faculty:** *Course Code & Faculty*  
-- **Submission Date:** *DD Mon YYYY*
-- Optional: version number or GitHub URL.
+- **Developed By:** *Utkarsh Gupta (24BSA10214)*  
+- **Course:** *Programming in Java CSE2006*  
+- **Faculty:** *Dr. Manorma Chouhan*
+- **Submission Date:** *25/11/2025*
+
 
 ## 2. Introduction
 CoinTrack is a lightweight console application that helps individuals monitor day-to-day finances without installing heavy accounting software. The project demonstrates Core Java mastery by combining file I/O, object modeling, algorithmic data aggregation, and modular design. It aligns with flipped-class objectives by letting the student ideate a real problem, craft a layered solution, and document every architectural decision. This section should outline how the application fits into the syllabus themes (e.g., collections, exception handling, separation of concerns).
